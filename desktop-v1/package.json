@@ -1,0 +1,10 @@
+{
+  "name": "nexus-assistant",
+  "version": "1.0.0",
+  "private": true,
+  "main": "main.js",
+  "description": "NEXUS personal desktop assistant for Windows",
+  "scripts": { "start": "electron ." },
+  "dependencies": { "electron": "^35.0.0" },
+  "devDependencies": {}
+}
